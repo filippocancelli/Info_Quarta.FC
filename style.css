@@ -41,6 +41,12 @@ body {
     margin-bottom: 10px;
 }
 
+.foto-destra {
+    float: right;
+    margin-left: 15px;
+    margin-bottom: 10px;
+}
+
 .tit-main {
     font-family: 'Audiowide', cursive;
     text-align: center;
@@ -76,25 +82,7 @@ body {
     margin-bottom: 15px;
 }
 
-.lista-giochi {
-    list-style-type: none;
-    padding-left: 0;
-    line-height: 1.8;
-}
 
-.lista-giochi li {
-    margin-bottom: 12px;
-    padding-left: 25px;
-    position: relative;
-}
-
-
-.lista-giochi li::before {
-    content: "🎵";
-    position: absolute;
-    left: 0;
-    top: 0;
-}
 
 .descrizione {
     line-height: 1.6;
@@ -115,3 +103,4 @@ body {
     border-radius: 10px;
     border: 2px solid deeppink;
     display: block;
+}
