@@ -14,11 +14,11 @@
         </div>
 
         <div class="menu-laterale">
-            <a class="voce-menu" href="{{url_for('/')}}">Home</a>
-            <a class="voce-menu" href="{{url_for('/giochi')}}">Giochi</a>
-            <a class="voce-menu" href="{{url_for('/settings')}}">Settings</a>
+            {% for k in pagine %}
+            <a class="voce-menu" href="{{url_for('k')}}">{{k}}</a>
+            {% endfor %}
         </div>
-
+    
         <div class="sezione-banner">
             <img src="{{url_for('static', filename='foto-titolo.jpeg)}}" alt="Grafica Musicale Aura Music" class="immagine-banner">
         </div>

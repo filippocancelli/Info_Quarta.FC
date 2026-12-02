@@ -3,7 +3,9 @@ app = Flask(__name__)
 
 @app.route("/")
 def home():
-    return render_template ("provaaura.html")
+    voci_menu = ["Home","Giochi","Settings"    
+    ]
+    return render_template("provaaura.html", pagine=voci_menu)
 
 @app.route("/giochi")
 def giochi():
