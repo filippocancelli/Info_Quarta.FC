@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>{% block titolo %}Aura Music - Music Games{% endblock %}</title>
+    <link rel="icon" type="image/png" href="{{ url_for('static', filename='Aura_Music.png') }}">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Audiowide&display=swap">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="intestazione">
+        <a href="{{ url_for('home') }}"><img src="{{ url_for('static', filename='Aura_Music.png') }}" alt="Logo" class="foto-sinistra" width="100">  </a>
+        <!-- <img src="{{ url_for('static', filename='User.png') }}" alt="User" class="foto-destra" width="100"> -->
+        
+        {% block intestazione_pagina %}
+            <h1 class="tit-main">Aura Music</h1>
+        {% endblock %}
+    </div>
+
+    <div class="menu-laterale">
+        {% for k in pagine %}
+            <a class="voce-menu" href="{{ url_for(k) }}">{{ k }}</a>
+        {% endfor %}
+    </div>
+
+ <div class="sezione-banner">
+        <img src="{{ url_for('static', filename='foto-titolo.jpeg') }}" alt="Grafica Musicale Aura Music" class="immagine-banner">
+    </div>
+
+    {% block contenuto %}
+    {% endblock %}
+
+    <div class="piede">© Aura Music</div>
+</body>
+</html>
