@@ -122,3 +122,21 @@ body {
     border: 2px solid deeppink;
     display: block;
 }
+.voce-form {
+    font-family: 'Audiowide', cursive;
+    color: white;
+    font-size: 17px;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+button {
+  margin-top: 18px;
+  padding: 10px 20px;
+  background-color: deeppink;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-family: 'Audiowide', cursive;
+}

@@ -29,47 +29,9 @@ def home():
 def giochi():
     return render_template("giochi.html", pagine=voci_menu)
 
-@app.route("/indovina-il-titolo", methods=["GET", "POST"])
+@app.route("/indovina-il-titolo", )
 def titolo():
-    artista = None
-    verso = None
-    risultato = None
-
-    if request.method == "POST":
-        azione = request.form.get("azione")
-
-        if azione == "pesca":
-            scelta = request.form.get("artista")
-            if scelta == "travis":
-                artista = "Travis Scott"
-                verso = random.choice(list(canzoni_travis.values()))
-            else:
-                artista = "Playboi Carti"
-                verso = random.choice(list(canzoni_carti.values()))
-
-        elif azione == "controlla":
-            verso = request.form.get("verso_estratto")
-            risposta_utente = request.form.get("risposta", "").strip().lower()
-
-            tutti_brani = {**canzoni_travis, **canzoni_carti}
-            titolo_giusto = ""
-
-            for nome_canzone, testo in tutti_brani.items():
-                if testo == verso:
-                    titolo_giusto = nome_canzone
-
-            if risposta_utente == titolo_giusto:
-                risultato = f"Giusto! La canzone era proprio '{titolo_giusto.title()}'!"
-            else:
-                risultato = f"Sbagliato! Hai scritto '{risposta_utente}', ma era '{titolo_giusto.title()}'."
-
-    return render_template(
-        "indovina-il-titolo.html",
-        pagine=voci_menu,
-        artista=artista,
-        verso=verso,
-        risultato=risultato
-    )
+    return render_template("indovina-il-titolo.html",pagine=voci_menu,)
 
 @app.route("/settings")
 def settings():

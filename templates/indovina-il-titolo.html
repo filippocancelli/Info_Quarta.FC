@@ -8,39 +8,15 @@
 
     <form action="{{ url_for('titolo') }}" method="post">
         <fieldset>
-            <legend>1. Scegli l'artista da cui pescare:</legend>
+            <legend class="voce-menu">1. Scegli l'artista da cui pescare:</legend>
 
             <input type="radio" id="travis" name="artista" value="travis" checked>
-            <label for="travis">Travis Scott</label>
+            <label for="travis" class="voce-form">Travis Scott</label>
 
             <input type="radio" id="carti" name="artista" value="carti">
-            <label for="carti">Playboi Carti</label>
+            <label for="carti" class="voce-form">Playboi Carti</label>
         </fieldset>
-
-        <button type="submit" name="azione" value="pesca">Pesca Canzone Random</button>
+        
+        <button type="submit" name="azione" value="pesca" class="button">Cliccami</button>
     </form>
-
-    {% if verso %}
-        <br>
-        <form action="{{ url_for('titolo') }}" method="post">
-            <fieldset>
-                <legend>2. Indovina il titolo</legend>
-
-                <label for="verso_estratto">Verso estratto:</label>
-                <select id="verso_estratto" name="verso_estratto">
-                    <option value="{{ verso }}">{{ verso }}</option>
-                </select>
-
-                <label for="risposta">Scrivi il titolo della canzone:</label>
-                <input type="text" id="risposta" name="risposta" required>
-            </fieldset>
-
-            <button type="submit" name="azione" value="controlla">Verifica Risposta</button>
-        </form>
-    {% endif %}
-
-    {% if risultato %}
-        <p><strong>{{ risultato }}</strong></p>
-    {% endif %}
-</div>
 {% endblock %}
