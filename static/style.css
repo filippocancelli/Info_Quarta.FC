@@ -140,3 +140,11 @@ button {
   font-size: 15px;
   font-family: 'Audiowide', cursive;
 }
+.giochi_immagini img{
+    width: 500px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 2px solid deeppink;
+    display: block;
+}

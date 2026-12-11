@@ -29,13 +29,17 @@ def home():
 def giochi():
     return render_template("giochi.html", pagine=voci_menu)
 
-@app.route("/indovina-il-titolo", )
+@app.route("/indovina-il-titolo", methods= ["GET", "POST"])
 def titolo():
     return render_template("indovina-il-titolo.html",pagine=voci_menu,)
 
 @app.route("/settings")
 def settings():
     return render_template("settings.html", pagine=voci_menu)
+
+@app.route("/indovina-il-titolo", methods= ["GET", "POST"])
+def album():
+    return render_template("indovina-l-album.html",pagine=voci_menu,)
 
 if __name__ == "__main__":
     app.run(host="127.0.0.1", port=5000, debug=True)

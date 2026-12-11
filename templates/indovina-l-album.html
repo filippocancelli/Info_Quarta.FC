@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+
+{% block titolo %}Indovina l' album - Aura Music{% endblock %}
+
+{% block contenuto %}
+<div class="contenuto">
+    <h2 class="sottotitolo">Indovina la canzone:</h2>
+
+    <form action="{{ url_for('titolo') }}" method="post">
+    <fieldset>
+        <legend class="voce-menu">1. Scegli il genere musicale:</legend>
+        <label for="genere" class="voce-form">Genere</label>
+        <select id="genere" name="genere">
+            <option value="rap">Rap </option>
+            <option value="Hip-Hop">Hip-Hop</option>
+        </select>
+    </fieldset>
+
+  <!--   
+    <fieldset>
+        <legend class="voce-menu">2. Scegli l'artista:</legend>
+
+        <input type="radio" id="travis" name="artista" value="travis" checked>
+        <label for="travis" class="voce-form">Travis Scott</label>
+
+        <input type="radio" id="carti" name="artista" value="carti">
+        <label for="carti" class="voce-form">Playboi Carti</label>
+    </fieldset>
+    
+    <button type="submit" name="azione" value="pesca" class="button">Cliccami</button>
+</form> -->
+
+{% endblock %}

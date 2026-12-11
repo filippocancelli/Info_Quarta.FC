@@ -10,9 +10,10 @@
     <div class="contenuto">
         <h2 class="sottotitolo">I Nostri Giochi Musicali</h2>
         <p>Qua andranno i link alle diverse pagine dei giochi:</p>
-        <ul>
-            <li><a class="voce" href="{{ url_for('titolo') }}">Indovina il titolo</a></li>
-        </ul>  
+            <a class="voce" href="{{ url_for('titolo') }}" class="voce-menu">Indovina il titolo</a>
+            <img src="{{ url_for('static', filename='gioco-testo.jpeg') }}" alt="Preview gioco testo" class="giochi_immagini">
+            <a class="voce" href="{{ url_for('album') }}" class="voce-menu">Indovina l'album dalla copertina</a>
+            <img src="{{ url_for('static', filename='gioco-album.jpeg') }}" alt="Preview gioco album" class="giochi_immagini">
     </div>
 {% endblock %}
                   
